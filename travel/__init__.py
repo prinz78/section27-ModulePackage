@@ -1,0 +1,1 @@
+# Mot clé pour declarer un Package en nomant le fichier d'intialisaation du package __init__.py
